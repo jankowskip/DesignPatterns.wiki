@@ -1,5 +1,3 @@
 ###MVC
 ***
-
-<a href="https://github.com/jankowskip/DesignPatterns/tree/master/MVCVelocityCalculator"><b>Example: MVCVelocityCalculator</b></a><br>
-<br>
+<a href="https://github.com/jankowskip/DesignPatterns/tree/master/MVCVelocityCalculator"><b>MVCVelocityCalculator</b></a> is in 100% my project. 
