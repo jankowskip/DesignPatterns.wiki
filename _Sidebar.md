@@ -21,3 +21,4 @@
 
 
 **Design Rules**
+* [Rules](https://github.com/jankowskip/DesignPatterns/wiki/Rules)
