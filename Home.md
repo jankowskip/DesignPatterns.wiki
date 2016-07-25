@@ -3,6 +3,7 @@
 DesignPatterns represents my adventure with book “Head First Design Patterns”.<br>
 It's a collection of small projects showing the solutions of various problems using different design patterns.<br>
 I uploaded this project to help beginner programmers understand design patterns.<br>
+On next pages i will only describe issue which solve my code. 
 
 
 
