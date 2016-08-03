@@ -7,10 +7,10 @@
 6. Klasy powinny być otwarte na rozbudowe, ale zamknięte na modyfikacje.
 7. Uzależniaj kod od abstrakcji, a nie od klas rzeczywistych. (DIP Dependency Inversion Principle)
 8. Ograniczenia interakcji / Prawo Demeter - rozmawiaj tylko z najbliższymi przyjaciółmi.
-Dla dowolnego obiektu wywołujemy metody które należą do:
-- samego obiektu.
-- obiektów przekazywanych jako argument metody.
-- dowolnego obiektu, który tworzy dana metoda.
-- dowolnego składnika danego obiektu.
+ Dla dowolnego obiektu wywołujemy metody które należą do:
+ - samego obiektu.
+ - obiektów przekazywanych jako argument metody.
+ - dowolnego obiektu, który tworzy dana metoda.
+ - dowolnego składnika danego obiektu.
 9. Reguła Hollywood Nie dzwon do nas my zadzwonimy do ciebie (318) składniki wysokiego poziomu decydują o tym, kiedy i w jaki sposób skorzystają ze składników niższego poziomu.
 10. Klasa powinna mieć tylko jeden powód do zmian
